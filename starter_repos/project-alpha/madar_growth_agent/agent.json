@@ -1,0 +1,24 @@
+{
+  "agent": {
+    "id": "madar_growth_agent",
+    "name": "MADAR Growth Agent",
+    "version": "1.0.0",
+    "description": "Zero-cost multi-agent marketing and sales pipeline for MADAR"
+  },
+  "graph": {
+    "id": "madar-growth-agent-graph",
+    "goal_id": "madar-zero-cost-growth",
+    "version": "1.0.0",
+    "entry_node": "intake-orchestrator",
+    "entry_points": {
+      "start": "intake-orchestrator"
+    },
+    "pause_nodes": [
+      "sales-nurturer",
+      "conversion-closer"
+    ],
+    "terminal_nodes": [
+      "reporting-analyst"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "market": "Egypt",
+  "week_focus": ["new cairo", "north coast"],
+  "priority_personas": ["client_standard", "broker", "developer"],
+  "language": ["ar", "en"],
+  "weekly_targets": {
+    "qualified_leads": 30,
+    "booked_calls": 8
+  }
+}

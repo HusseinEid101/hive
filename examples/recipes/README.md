@@ -30,6 +30,7 @@ Each recipe is a markdown file (or folder with a markdown file) containing:
 | [news_jacking](news_jacking/) | Personalized outreach triggered by real-time company news |
 | [ad_campaign_monitoring](ad_campaign_monitoring/) | Monitor and analyze advertising campaign performance |
 | [crm_update](crm_update/) | Ensure every lead has follow-up dates and status |
+| [madar_marketing_sales](madar_marketing_sales/) | Zero-cost multi-agent marketing and sales system for MADAR |
 
 ### Customer Success
 | Recipe | Description |
